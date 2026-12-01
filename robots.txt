@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.bloomlifeyoga.com.au/sitemap.xml
